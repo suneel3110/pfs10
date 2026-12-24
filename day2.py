@@ -24,8 +24,11 @@ age=100
 #a==12
 #print(a)
 
-a,b='munna',66
-print(a,b)
+#a,b='munna',66
+#print(a,b)
 
+
+a,b='madhan',23
+print(a,b)
 #IDENTIFIERS --> Names given to variables,functions,classes,modules....
                # They also follow the rules of variables.
