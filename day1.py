@@ -1,0 +1,1 @@
+print("madhan is a CEO for batch 10")
