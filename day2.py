@@ -114,6 +114,25 @@ c=bool(score)
 print(c)   #float->bool
 
 
+#bool
+valid=True
+print(int(valid)) #bool->int
+print(float(valid))#bool->float
+print(complex(valid))#bool->complex
+
+#complex
+value=31+10j
+
+print(int(value.real)) #complex->int
+print(float(value.real))#complex->float
+print(bool(value))#complex->bool
+
+
+
+
+
+
+
 
 
 
